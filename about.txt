@@ -1,0 +1,141 @@
+Tahap 1 Perencanaan Penelitian
+
+HemoTrack
+Hemodialysis Patient Monitoring System
+
+Pengembangan Sistem Informasi Pemantauan Perkembangan Pasien Hemodialisis Berbasis Web
+Konsep awal telah dirumuskan
+
+1. Latar belakang ide
+Ide HemoTrack berawal dari keinginan untuk membantu pemantauan perkembangan pasien yang menjalani hemodialisis (cuci darah).
+
+Sistem ini dirancang agar riwayat sesi hemodialisis dan hasil pemeriksaan pasien dapat disimpan secara terstruktur, sehingga tenaga medis lebih mudah melihat riwayat pasien dan pasien dapat mengetahui perkembangan kesehatannya sendiri.
+
+2. Identifikasi masalah
+Beberapa permasalahan yang menjadi dasar pengembangan HemoTrack:
+1. Riwayat sesi hemodialisis perlu dikelola secara terstruktur agar jumlah dan tanggal sesi yang telah dijalani pasien mudah diketahui.
+2. Hasil pemeriksaan pasien dari waktu ke waktu perlu disimpan agar perkembangan pasien dapat ditinjau kembali.
+3. Data pemeriksaan dalam bentuk catatan mungkin membutuhkan waktu lebih untuk dibandingkan, sehingga diperlukan visualisasi berupa grafik.
+4. Pasien membutuhkan akses untuk melihat riwayat sesi hemodialisis dan perkembangan hasil pemeriksaannya sendiri.
+Catatan: Ini masih identifikasi masalah awal yang perlu diperkuat dengan penelitian terdahulu.
+
+3. Rumusan masalah sementara
+Bagaimana mengembangkan sistem informasi berbasis web yang dapat membantu tenaga medis dalam mengelola riwayat hemodialisis dan memudahkan pasien memantau perkembangan kesehatannya melalui visualisasi data?
+
+4. Tujuan penelitian
+1. Mengembangkan website untuk mengelola data dan riwayat sesi hemodialisis pasien.
+2. Menyediakan visualisasi grafik berdasarkan hasil pemeriksaan pasien.
+3. Memudahkan tenaga medis dalam melihat riwayat perkembangan pasien.
+4. Memberikan akses kepada pasien untuk melihat riwayat dan grafik perkembangannya sendiri.
+
+5. Target pengguna
+HemoTrack memiliki dua kelompok pengguna.
+A. Tenaga medis (dokter dan perawat)
+
+Memiliki hak akses yang sama untuk:
+- Melihat daftar pasien.
+- Menambahkan dan mengelola data pasien.
+- Mencatat sesi hemodialisis.
+- Memasukkan hasil pemeriksaan.
+- Menambahkan catatan perkembangan.
+- Melihat grafik perkembangan pasien.
+- Melihat seluruh riwayat pemeriksaan pasien.
+  
+  B. Pasien
+  
+  Memiliki akses untuk:
+- Melihat profil pribadi.
+- Melihat jumlah sesi hemodialisis.
+- Melihat riwayat tanggal hemodialisis.
+- Melihat grafik perkembangan pribadi.
+
+6. Ruang lingkup dan batasan
+Untuk menjaga proyek tetap realistis:
+- Produk dikembangkan dalam bentuk website.
+- Sistem memiliki dua kelompok hak akses: tenaga medis dan pasien.
+- Pasien hanya dapat melihat data miliknya sendiri.
+- Grafik dibuat berdasarkan data pemeriksaan yang tersimpan.
+- Website tidak melakukan diagnosis medis.
+- Website tidak memberikan rekomendasi atau keputusan medis otomatis.
+- Pengembangan dan pengujian awal menggunakan data pasien fiktif.
+- Parameter pemeriksaan yang digunakan harus mengacu pada sumber medis tepercaya.
+
+7. Gambaran produk
+Secara garis besar, website HemoTrack nantinya memiliki halaman:
+1. Login.
+2. Dashboard.
+3. Daftar pasien.
+4. Detail pasien.
+5. Riwayat hemodialisis.
+6. Pencatatan pemeriksaan.
+7. Grafik perkembangan.
+8. Profil pasien.
+Daftar ini masih berupa gambaran awal, belum menjadi rancangan teknis final.
+
+8. Rencana validasi
+Kita akan menggunakan:
+- Penelitian terdahulu sebagai dasar pengembangan.
+- Sumber medis tepercaya untuk menentukan informasi dan parameter pemeriksaan.
+- Konsultasi dengan dokter atau perawat jika diperlukan untuk memvalidasi kebutuhan medis.
+
+Tahap 3 Perancangan penelitian dan produk
+
+HemoTrack Hemodialysis Patient Monitoring System
+Arah produk sementara
+Tujuan utama: Membantu pengelolaan dan akses informasi riwayat perawatan pasien hemodialisis.
+
+Pengguna:
+- Tenaga medis.
+- Pasien.
+
+Fokus utama:
+- Pencatatan riwayat hemodialisis.
+- Penyimpanan hasil pemeriksaan.
+- Pemantauan perkembangan melalui grafik.
+- Akses informasi berdasarkan hak pengguna.
+Bentuk: Prototipe website mandiri dengan data fiktif.
+
+Kita punya tiga kelompok data untuk HemoTrack:
+1. Data pemeriksaan: Hb, ureum, kalium, kalsium, fosfat, albumin, dan lainnya.
+2. Data kondisi fisik: berat badan dan tekanan darah.
+3. Data sesi hemodialisis: tanggal, durasi, serta hasil kecukupan dialisis seperti Kt/V.
+
+1. Data pasien
+Informasi dasar untuk mengenali setiap pasien.
+Informasi	Contoh
+ID pasien	HMT001
+Nama	Budi
+Tanggal lahir	12 Mei 1970
+Jenis kelamin	Laki-laki
+Tanggal mulai terdaftar	20 November 2026
+
+2. Data tenaga medis
+Informasi akun orang yang mengelola data pasien.
+Informasi	Contoh
+ID tenaga medis	TM001
+Nama	Andi
+Username	andi01
+Password	Disimpan dalam bentuk terenkripsi/hash
+Peran	Tenaga medis
+
+3. Data pemeriksaan pasien
+Setiap kali ada pemeriksaan, sistem menyimpan hasilnya.
+Informasi	Contoh
+ID pemeriksaan	PM001
+ID pasien	HMT001
+Jenis pemeriksaan	Hemoglobin
+Hasil	10,5
+Satuan	g/dL
+Tanggal pemeriksaan	20 November 2026
+Keterangan	Sebelum/sesudah dialisis jika relevan
+
+4. Data sesi hemodialisis
+Setiap sesi memiliki catatan tersendiri.
+Informasi	Contoh
+ID sesi	HD001
+ID pasien	HMT001
+Tanggal sesi	20 November 2026
+Durasi	4 jam
+Berat badan sebelum	65 kg
+Berat badan sesudah	63 kg
+Kt/V	1,2 jika tersedia

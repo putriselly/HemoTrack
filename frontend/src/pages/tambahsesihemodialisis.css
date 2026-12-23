@@ -1,0 +1,256 @@
+
+/* Pengaturan dasar */
+* {
+    box-sizing: border-box;
+}
+
+.tambah-sesi-hemodialisis {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #080808;
+    font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #2A5F88;
+    border-right: 1px solid #e8e8ee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tambah-pasien .sidebar a.active {
+    background-color: #20b2a5;
+    color: white;
+}
+
+.dashboard-logo {
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.name {
+    font-size: 11px;
+    font-weight: 60px;
+    text-align: center;
+    margin-top: -35px;
+    color: white;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0eaff;
+    color: #20A69A;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f0;
+    color: #d64545;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Konten utama */
+.tambah-sesi-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 35px;
+}
+
+/* Header */
+.tambah-sesi-content .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.tambah-sesi-content .name-page {
+    font-size: 22px;
+    font-style: italic;
+    margin: 0;
+}
+
+.tambah-sesi-content .dokter-name {
+    font-size: 12px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Area utama */
+.tambah-sesi-content main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Panel informasi pasien */
+.tambah-sesi-content .info-pasien {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 15px;
+}
+
+.tambah-sesi-content .judul-info-pasien {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+
+.tambah-sesi-content .nama-pasien {
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0 0 5px;
+}
+
+.tambah-sesi-content .id-pasien {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Panel informasi sesi */
+.tambah-sesi-content .informasi-sesi {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 15px;
+}
+
+.tambah-sesi-content .informasi-sesi > h3 {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 18px;
+}
+
+/* Kelompok input */
+.tambah-sesi-content .form-input-sesi {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 8px;
+}
+
+.tambah-sesi-content .form-input-sesi label {
+    font-size: 11px;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.tambah-sesi-content .form-input-sesi input {
+    width: 170px;
+    height: 20px;
+    padding: 3px 8px;
+    margin-bottom: 15px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    background-color: #dddddd;
+    font-size: 10px;
+    outline: none;
+}
+
+.tambah-sesi-content .form-input-sesi input:focus {
+    border-color: #209f9a;
+}
+
+.tambah-sesi-content .form-input-sesi small {
+    font-size: 10px;
+    margin-top: -10px;
+    margin-bottom: 20px;
+    margin-left: 5px;
+}
+
+/* Judul data pengukuran */
+.tambah-sesi-content .judul-pengukuran {
+    font-size: 16px;
+    font-style: italic;
+    margin: 20px 0 18px;
+}
+
+/* Tombol */
+.tambah-sesi-content .form-button {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.tambah-sesi-content .form-button button {
+    width: 78px;
+    height: 32px;
+    border: 1px solid #111111;
+    border-radius: 3px;
+    background-color: #20b2a5;
+    color: #080808;
+    font-size: 15px;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.tambah-sesi-content .form-button button:hover {
+    background-color: #18998f;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .tambah-sesi-hemodialisis .sidebar {
+        width: 180px;
+        min-width: 180px;
+        padding: 20px 12px;
+    }
+
+    .tambah-sesi-content {
+        padding: 20px;
+    }
+
+    .tambah-sesi-content .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 500px) {
+    .tambah-sesi-hemodialisis {
+        flex-direction: column;
+    }
+
+    .tambah-sesi-hemodialisis .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tambah-sesi-hemodialisis .sidebar .name {
+        margin-bottom: 20px;
+    }
+
+    .tambah-sesi-hemodialisis .sidebar a {
+        margin-bottom: 5px;
+    }
+
+    .tambah-sesi-content {
+        padding: 20px 15px;
+    }
+}

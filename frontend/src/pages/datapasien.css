@@ -1,0 +1,279 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #202020;
+}
+
+.data-pasien {
+    display: flex;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #2A5F88;
+    border-right: 1px solid #e8e8ee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.data-pasien .sidebar a.active {
+    background-color: #20b2a5;
+    color: white;
+}
+
+.dashboard-logo {
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.sidebar .name {
+    font-size: 11px;
+    font-weight: 60px;
+    text-align: center;
+    margin-top: -35px;
+    color: white;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0eaff;
+    color: #20A69A;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f0;
+    color: #d64545;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Area konten */
+.data-pasien-content {
+    flex: 1;
+    min-width: 0;
+    padding: 35px 45px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.name-page {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dokter-name {
+    font-size: 14px;
+    color: black;
+    margin: 0;
+}
+
+/* Konten utama */
+.data-pasien-content main {
+    width: 100%;
+    margin-top: 100px;
+    padding: 0 0 30px;
+}
+
+/* Pencarian */
+.search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 40px;
+    margin-left: 15px;
+}
+
+.search input {
+    width: 200px;
+    height: 25px;
+    padding: 5px 8px;
+    border: 1px solid #222222;
+    border-radius: 9px;
+    background-color: #d9d9d9;
+    font-size: 10px;
+    outline: none;
+}
+
+.search input:focus {
+    border: 1px solid #159f9b;
+}
+
+.search button {
+    height: 22px;
+    padding: 0 12px;
+    border: 1px solid #111111;
+    border-radius: 4px;
+    background-color: #19aaa5;
+    color: #000000;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #138d89;
+}
+
+/* Tabel pasien */
+.tabel {
+    width: 100%;
+    padding: 0 15px;
+    margin-top: -60px;
+}
+
+.tabel-pasien {
+    width: 75%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #000000;
+}
+
+.tabel-pasien th,
+.tabel-pasien td {
+    border: 1px solid #777777;
+    height: 40px;
+    text-align: center;
+    padding: 8px;
+}
+
+.tabel-pasien th {
+    font-size: 14px;
+    font-style: italic;
+    font-weight: bold;
+    height: 40px;
+}
+
+.tabel-pasien td {
+    font-size: 13px;
+}
+
+.tabel-pasien th:nth-child(1),
+.tabel-pasien td:nth-child(1) {
+    width: 38%;
+}
+
+.tabel-pasien th:nth-child(2),
+.tabel-pasien td:nth-child(2) {
+    width: 38%;
+}
+
+.tabel-pasien th:nth-child(3),
+.tabel-pasien td:nth-child(3) {
+    width: 24%;
+}
+
+/* Tombol detail */
+.btn-detail {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+/* Saat tombol diarahkan oleh mouse */
+.btn-detail:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* Mencegah warna ungu setelah diklik */
+.btn-detail:visited {
+    color: white;
+}
+
+
+/* Pagination */
+.pagination {
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 18px;
+    padding: 0 2px;
+}
+
+.pagination span {
+    font-size: 11px;
+    font-style: italic;
+}
+
+.pagination-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.pagination-button button {
+    width: 22px;
+    height: 25px;
+    border: none;
+    background: none;
+    color: #111111;
+    font-size: 19px;
+    cursor: pointer;
+}
+
+.pagination-button button:hover {
+    color: #159f9b;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 135px;
+        min-width: 135px;
+        padding: 20px 7px;
+    }
+
+    .data-pasien-content {
+        padding: 25px 15px;
+    }
+
+    .tabel-pasien,
+    .pagination {
+        width: 100%;
+    }
+
+    .data-pasien-content main {
+        margin-top: 60px;
+    }
+
+    .dokter-name {
+        font-size: 10px;
+    }
+}

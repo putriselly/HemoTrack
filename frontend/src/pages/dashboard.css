@@ -1,0 +1,229 @@
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f7f8fc;
+    font-family: Arial, sans-serif;
+    color:black;
+}
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #2A5F88;
+    border-right: 1px solid #e8e8ee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.dashboard .sidebar a.active {
+    background-color: #20b2a5;
+    color: white;
+}
+
+.dashboard-logo {
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.name {
+    font-size: 11px;
+    font-weight: 60px;
+    text-align: center;
+    margin-top: -35px;
+    color: white;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0eaff;
+    color: #20A69A;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f0;
+    color: #d64545;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.dashboard-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 40px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.name-page {
+    font-size: 25px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.dokter-name {
+    font-size: 14px;
+    color: black;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+.total-pasien,
+.total-HD {
+    flex: 1;
+    min-width: 220px;
+    max-width: 300px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid black;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.total-pasien h3:first-child,
+.total-HD h3:first-child {
+    font-size: 30px;
+    margin: 0 0 10px;
+    color: black;
+}
+
+.total-pasien h3:last-child,
+.total-HD h3:last-child {
+    font-size: 14px;
+    font-weight: 500;
+    color: black;
+    margin: 0;
+}
+
+.data-pasien-terbaru {
+    width: 100%;
+    font-size: 18px;
+    margin: 15px 0 0;
+}
+
+
+.table-pasien-terbaru {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #ffffff;
+    border: 1px solid black;
+    border-radius: 12px;
+}
+
+/* Tabel pasien dashboard */
+.table-pasien {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Header dan isi tabel */
+.table-pasien th,
+.table-pasien td {
+    border: 1px solid #777777;
+    height: 40px;
+    text-align: center;
+    padding: 8px;
+}
+
+/* Header tabel */
+.table-pasien th {
+    background-color: #faf9fd;
+    color: black;
+    font-weight: 600;
+}
+
+/* Isi tabel */
+.table-pasien td {
+    color: black;
+}
+
+/* Tombol detail */
+.btn-detail {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+/* Saat tombol diarahkan oleh mouse */
+.btn-detail:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* Mencegah warna ungu setelah diklik */
+.btn-detail:visited {
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 190px;
+        min-width: 190px;
+        padding: 20px 12px;
+    }
+
+    .dashboard-content {
+        padding: 25px 20px;
+    }
+
+    .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 550px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+    }
+
+    .logout-button {
+        margin-top: 0;
+    }
+
+    .dashboard-content {
+        padding: 20px 15px;
+    }
+}

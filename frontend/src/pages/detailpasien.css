@@ -1,0 +1,371 @@
+* {
+    box-sizing: border-box;
+}
+
+.detail-pasien {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+    color: #080808;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #2A5F88;
+    border-right: 1px solid #e8e8ee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.detail-pasien .sidebar a.active {
+    background-color: #20b2a5;
+    color: white;
+}
+
+.dashboard-logo {
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.name {
+    font-size: 11px;
+    font-weight: 60px;
+    text-align: center;
+    margin-top: -35px;
+    color: white;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0eaff;
+    color: #20A69A;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f0;
+    color: #d64545;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Konten utama */
+.tambah-pasien-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 40px;
+}
+
+/* ==============================
+   KONTEN UTAMA
+============================== */
+.detail-pasien-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 35px;
+}
+
+/* Header halaman */
+.detail-pasien-content .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.detail-pasien-content .name-page {
+    font-size: 22px;
+    font-style: italic;
+    margin: 0;
+}
+
+.detail-pasien-content .dokter-name {
+    font-size: 12px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Susunan seluruh panel */
+.detail-pasien-content main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* ==============================
+   INFORMASI PASIEN
+============================== */
+.detail-pasien-content .info-pasien {
+    position: relative;
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 12px;
+    min-height: 210px;
+}
+
+.detail-pasien-content .judul-info-pasien {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 15px;
+}
+
+.detail-pasien-content .nama-pasien {
+    font-size: 15px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0 0 3px;
+}
+
+.detail-pasien-content .id-pasien {
+    font-size: 15px;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+.detail-pasien-content .tanggal-lahir,
+.detail-pasien-content .alamat {
+    font-size: 15px;
+    font-style: italic;
+    margin: 0 0 22px;
+}
+
+/* Tombol edit pasien */
+.detail-pasien-content .aksi-pasien {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -5px;
+}
+
+.detail-pasien-content .aksi-pasien a {
+    color: #080808;
+    font-size: 13px;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.detail-pasien-content .aksi-pasien a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   GRAFIK PERKEMBANGAN
+============================== */
+.detail-pasien-content .grafik-perkembangan {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 12px;
+    min-height: 295px;
+}
+
+.detail-pasien-content .judul-grafik {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 25px;
+}
+
+.detail-pasien-content .grafik-perkembangan label {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 12px;
+}
+
+.detail-pasien-content .grafik-perkembangan select {
+    width: 175px;
+    height: 23px;
+    padding: 2px 7px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    background-color: #dddddd;
+    font-size: 10px;
+    outline: none;
+}
+
+.detail-pasien-content .grafik-perkembangan select:focus {
+    border-color: #209f9a;
+}
+
+/* Tempat grafik */
+.detail-pasien-content .grafik {
+    width: 100%;
+    height: 170px;
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grafik {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   RIWAYAT PEMERIKSAAN DAN SESI
+============================== */
+.detail-pasien-content .riwayat-pemeriksaan,
+.detail-pasien-content .riwayat-sesi-hemodialisis {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 12px 20px 20px;
+}
+
+.detail-pasien-content .riwayat-pemeriksaan h3,
+.detail-pasien-content .riwayat-sesi-hemodialisis h3 {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 22px;
+}
+
+.detail-pasien-content .riwayat-pemeriksaan > p,
+.detail-pasien-content .riwayat-sesi-hemodialisis > p {
+    font-size: 11px;
+    margin: 0 0 12px;
+}
+
+/* Tabel */
+.detail-pasien-content .tabel-riwayat-pemeriksaan,
+.detail-pasien-content .tabel-riwayat-hemodialisis {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 12px;
+}
+
+.detail-pasien-content .tabel-riwayat-pemeriksaan th,
+.detail-pasien-content .tabel-riwayat-pemeriksaan td,
+.detail-pasien-content .tabel-riwayat-hemodialisis th,
+.detail-pasien-content .tabel-riwayat-hemodialisis td {
+    height: 30px;
+    border: 1px solid #777777;
+    padding: 5px;
+    text-align: center;
+}
+
+.detail-pasien-content .tabel-riwayat-pemeriksaan th,
+.detail-pasien-content .tabel-riwayat-hemodialisis th {
+    font-size: 13px;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* ==============================
+   PAGINATION
+============================== */
+.detail-pasien-content .pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    margin-left: 30px;
+}
+
+.detail-pasien-content .pagination-button {
+    display: flex;
+    gap: 8px;
+    position: relative;
+    right: -120px;
+}
+
+.detail-pasien-content .pagination span {
+    font-size: 11px;
+    font-style: italic;
+}
+
+.detail-pasien-content .pagination-button {
+    display: flex;
+    gap: 8px;
+}
+
+.detail-pasien-content .pagination-button button {
+    border: none;
+    background: transparent;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* ==============================
+   TOMBOL TAMBAH
+============================== */
+.detail-pasien-content .aksi-riwayat {
+    margin-top: 35px;
+}
+
+.detail-pasien-content .aksi-riwayat a {
+    color: #080808;
+    font-size: 13px;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.detail-pasien-content .aksi-riwayat a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 768px) {
+    .detail-pasien .sidebar {
+        width: 180px;
+        min-width: 180px;
+        padding: 20px 12px;
+    }
+
+    .detail-pasien-content {
+        padding: 20px;
+    }
+
+    .detail-pasien-content .dashboard-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 500px) {
+    .detail-pasien {
+        flex-direction: column;
+    }
+
+    .detail-pasien .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .detail-pasien .sidebar .name {
+        margin-bottom: 20px;
+    }
+
+    .detail-pasien .sidebar a {
+        margin-bottom: 5px;
+    }
+
+    .detail-pasien-content {
+        padding: 20px 15px;
+    }
+}

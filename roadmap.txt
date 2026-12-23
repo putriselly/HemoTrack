@@ -1,0 +1,82 @@
+Tahap 1 — Perencanaan penelitian
+
+Fokus: menentukan arah proyek.
+- Menentukan topik penelitian.
+- Mengidentifikasi masalah.
+- Menentukan tujuan penelitian.
+- Menentukan target pengguna.
+- Menentukan ruang lingkup website.
+Output: konsep penelitian
+
+
+
+Tahap 2 — Studi literatur
+
+Fokus: mencari dasar ilmiah.
+- Mencari minimal 2–3 jurnal terdahulu.
+- Mempelajari penelitian sejenis.
+- Mencari teori yang mendukung.
+- Menentukan celah atau pembeda penelitian kita.
+Output: referensi dan landasan teori
+
+
+
+Tahap 3 — Perancangan penelitian dan produk
+
+Fokus: merancang sebelum membangun.
+- Menentukan metode penelitian dan pengembangan.
+- Menentukan kebutuhan pengguna.
+- Membuat daftar fitur.
+- Membuat alur penggunaan website.
+- Merancang database dan tampilan.
+Output: rancangan penelitian dan website
+
+
+
+Tahap 4 — Pengembangan website
+
+Fokus: membangun produk.
+- Membuat struktur halaman.
+- Membuat sistem login dan hak akses.
+- Membuat pengelolaan data pasien.
+- Membuat pencatatan pemeriksaan.
+- Membuat grafik perkembangan.
+- Membuat halaman khusus pasien.
+Output: website versi awal
+
+
+
+Tahap 5 — Pengujian dan evaluasi
+
+Fokus: memastikan produk bekerja.
+- Menguji setiap fitur.
+- Menguji perbedaan hak akses.
+- Menguji penyimpanan dan tampilan grafik.
+- Meminta masukan calon pengguna atau ahli jika memungkinkan.
+- Memperbaiki kesalahan.
+Output: hasil pengujian
+
+
+
+Tahap 6 — Penyusunan artikel ilmiah
+
+Fokus: mendokumentasikan penelitian.
+- Pendahuluan.
+- Tinjauan pustaka.
+- Metode penelitian.
+- Hasil dan pembahasan.
+- Kesimpulan.
+- Daftar pustaka.
+Output: artikel ilmiah lengkap
+
+
+
+Tahap 7 — Finalisasi
+
+Fokus: memastikan semuanya siap dikumpulkan.
+- Memeriksa artikel.
+- Memastikan website berjalan.
+- Menyiapkan dokumentasi dan screenshot.
+- Menyesuaikan format dengan ketentuan dosen.
+Output: artikel dan website final
+

@@ -1,0 +1,256 @@
+
+/* Pengaturan dasar halaman */
+* {
+    box-sizing: border-box;
+}
+
+.tambah-pemeriksaan {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    color: #080808;
+}
+
+.sidebar {
+    width: 250px;
+    min-width: 250px;
+    min-height: 100vh;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    background-color: #2A5F88;
+    border-right: 1px solid #e8e8ee;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tambah-pemeriksaan .sidebar a.active {
+    background-color: #20b2a5;
+    color: white;
+}
+
+.dashboard-logo {
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.name {
+    font-size: 11px;
+    font-weight: 60px;
+    text-align: center;
+    margin-top: -35px;
+    color: white;
+}
+
+.sidebar a {
+    text-decoration: none;
+    color: white;
+    padding: 13px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.sidebar a:hover {
+    background-color: #f0eaff;
+    color: #20A69A;
+}
+
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: #fff0f0;
+    color: #d64545;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Konten utama */
+.tambah-pemeriksaan-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 35px;
+}
+
+/* Header halaman */
+.tambah-pemeriksaan .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.tambah-pemeriksaan .name-page {
+    font-size: 22px;
+    font-style: italic;
+    margin: 0;
+}
+
+.tambah-pemeriksaan .dokter-name {
+    font-size: 12px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Area utama */
+.tambah-pemeriksaan main {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Panel informasi pasien */
+.tambah-pemeriksaan .info-pasien {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 15px;
+}
+
+.tambah-pemeriksaan .judul-info-pasien {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 20px;
+}
+
+.tambah-pemeriksaan .nama-pasien {
+    font-size: 16px;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0 0 5px;
+}
+
+.tambah-pemeriksaan .id-pasien {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Panel informasi pemeriksaan */
+.tambah-pemeriksaan .input-pemeriksaan {
+    border: 1px solid #333333;
+    border-radius: 9px;
+    padding: 15px;
+}
+
+.tambah-pemeriksaan .input-pemeriksaan h3 {
+    font-size: 16px;
+    font-style: italic;
+    margin: 0 0 18px;
+}
+
+/* Input pemeriksaan */
+.select-jenis-pemeriksaan {
+    width: 170px;
+    height: 20px;
+    background-color: #d9d9d9;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 0 12px;
+    font-size: 14px;
+    color: #333;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.tambah-pemeriksaan .form-input-pemeriksaan {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
+    margin-left: 0;
+}
+
+.tambah-pemeriksaan .form-input-pemeriksaan label {
+    font-size: 11px;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+.tambah-pemeriksaan .form-input-pemeriksaan input {
+    width: 170px;
+    height: 20px;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    background-color: #dddddd;
+    padding: 3px 8px;
+    font-size: 10px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.tambah-pemeriksaan .form-input-pemeriksaan input:focus {
+    border-color: #209f9a;
+}
+
+/* Tombol form */
+.tambah-pemeriksaan .form-button {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.tambah-pemeriksaan .form-button button {
+    width: 78px;
+    height: 32px;
+    border: 1px solid #111111;
+    border-radius: 3px;
+    background-color: #20b2a5;
+    color: #080808;
+    font-size: 15px;
+    font-style: italic;
+    cursor: pointer;
+}
+
+.tambah-pemeriksaan .form-button button:hover {
+    background-color: #18998f;
+}
+
+/* Penyesuaian layar kecil */
+@media (max-width: 768px) {
+    .tambah-pemeriksaan .sidebar {
+        width: 180px;
+        min-width: 180px;
+        padding: 20px 12px;
+    }
+
+    .tambah-pemeriksaan-content {
+        padding: 20px;
+    }
+
+    .tambah-pemeriksaan .dashboard-header {
+        align-items: flex-start;
+        gap: 12px;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 500px) {
+    .tambah-pemeriksaan {
+        flex-direction: column;
+    }
+
+    .tambah-pemeriksaan .sidebar {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .tambah-pemeriksaan .sidebar .name {
+        margin-bottom: 20px;
+    }
+
+    .tambah-pemeriksaan .sidebar a {
+        margin-bottom: 5px;
+    }
+
+    .tambah-pemeriksaan-content {
+        padding: 20px 15px;
+    }
+}
