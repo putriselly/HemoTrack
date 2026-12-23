@@ -243,11 +243,6 @@ app.put('/pasien/:id', (req, res) => {
     });
 });
 
-// Mengaktifkan server
-app.listen(PORT, () => {
-    console.log(`Server berjalan di http://localhost:${PORT}`);
-});
-
 app.get('/pasien/:id/sesi-hemodialisis', (req, res) => {
     const id = req.params.id;
 
@@ -276,3 +271,13 @@ app.get('/pasien/:id/sesi-hemodialisis', (req, res) => {
         res.json(results);
     });
 });
+
+// Mengaktifkan server saat dijalankan secara lokal
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server berjalan di http://localhost:${PORT}`);
+    });
+}
+
+// Mengekspor aplikasi agar bisa digunakan oleh Vercel
+module.exports = app;
